@@ -49,6 +49,6 @@ This means you are free to use, modify, and distribute this software, but any de
 
 ## Contact
 
-- email: [commentkit@ankush.one](mailto:commentkit@ankush.one) 
+- email: [commentkit@ankushkun.com](mailto:commentkit@ankushkun.com) 
 - X: [@ankushKun_](https://x.com/ankushKun_)
 - discord: @ankushkun

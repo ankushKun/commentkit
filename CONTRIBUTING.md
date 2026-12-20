@@ -191,7 +191,7 @@ If you need help with contributing:
 
 - **Open a discussion** on GitHub
 - **Ask in issues** - Tag your question appropriately
-- **Email us** at [commentkit@ankush.one](mailto:commentkit@ankush.one)
+- **Email us** at [commentkit@ankushkun.com](mailto:commentkit@ankushkun.com)
 - **Discord** - Contact @ankushkun
 
 It is recommended to use public channels for questions and discussions.
